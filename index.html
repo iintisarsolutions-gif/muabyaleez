@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MUA BY Aleez | Makeup Artist & Bridal Makeup</title>
+  <meta name="description" content="Tempah makeup untuk nikah, sanding, tunang, dinner, konvokesyen dan majlis istimewa bersama MUA BY Aleez. Lihat pilihan makeup dan hantar pertanyaan melalui WhatsApp.">
+  <meta name="keywords" content="MUA Malaysia, makeup artist, makeup nikah, makeup sanding, makeup tunang, makeup dinner, makeup event, MUA BY Aleez">
+  <meta name="author" content="MUA BY Aleez">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#f8e8ed">
+  <link rel="canonical" href="https://www.domainanda.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ms_MY">
+  <meta property="og:title" content="MUA BY Aleez | Solekan Untuk Hari Istimewa Anda">
+  <meta property="og:description" content="Pilih gaya solekan yang sesuai dengan acara, personaliti dan keselesaan anda. Semak pakej dan buat pertanyaan.">
+  <meta property="og:url" content="https://www.domainanda.com/">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=1200&q=85">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --pink:#e9a9bb;--pink2:#f5dce4;--pink3:#fff5f7;--rose:#a95070;
+      --ink:#382a30;--muted:#79666e;--white:#fff;--line:#f0dce3;
+      --gold:#b98c68;--serif:"Playfair Display",serif;--display:"DM Serif Display",serif;
+      --body:"DM Sans",sans-serif;--alt:"Manrope",sans-serif;
+      --shadow:0 20px 60px rgba(119,57,81,.12);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:100px}
+    body{margin:0;background:#fffafb;color:var(--ink);font-family:var(--body);line-height:1.65;overflow-x:hidden}
+    body.modal-open{overflow:hidden}
+    a{color:inherit;text-decoration:none}
+    button,input,select,textarea{font:inherit}
+    button{cursor:pointer}
+    img{display:block;max-width:100%}
+    .container{width:min(1160px,calc(100% - 44px));margin:auto}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--rose);font:700 11px var(--alt);letter-spacing:.2em;text-transform:uppercase}
+    .eyebrow:before{content:"";width:28px;height:1px;background:var(--rose)}
+    .section-head{max-width:650px;margin:0 auto 48px;text-align:center}
+    .section-head .eyebrow:after{content:"";width:28px;height:1px;background:var(--rose)}
+    h2.section-title{font:500 clamp(34px,5vw,58px)/1.08 var(--serif);letter-spacing:-.035em;margin:15px 0;color:var(--ink)}
+    .section-desc{color:var(--muted);font-size:15px;margin:0 auto;max-width:550px}
+    .btn{border:0;border-radius:3px;padding:15px 23px;display:inline-flex;align-items:center;justify-content:center;gap:11px;font:700 12px var(--alt);letter-spacing:.08em;text-transform:uppercase;transition:.3s}
+    .btn-primary{background:var(--rose);color:#fff;box-shadow:0 10px 24px #a9507030}
+    .btn-primary:hover{background:#843b57;transform:translateY(-3px);box-shadow:0 15px 28px #a9507040}
+    .btn-outline{border:1px solid #d9a8b8;color:var(--rose);background:#fff}
+    .btn-outline:hover{background:var(--pink3);transform:translateY(-2px)}
+    .topbar{background:#4a333d;color:#fff;text-align:center;padding:8px 12px;font:500 10px var(--alt);letter-spacing:.15em}
+    .site-header{height:82px;background:#fffdfd;display:flex;align-items:center;position:sticky;top:0;z-index:50;border-bottom:1px solid #f4e7eb}
+    .nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:30px}
+    .brand{display:flex;align-items:center;gap:11px;min-width:190px}
+    .brand-mark{width:42px;height:42px;border:1px solid var(--pink);border-radius:50%;display:grid;place-items:center;color:var(--rose);font:italic 20px var(--serif)}
+    .brand-name{font:700 12px var(--alt);letter-spacing:.16em;line-height:1.25}
+    .brand-name small{display:block;font:500 9px var(--body);letter-spacing:.25em;color:#a98592;margin-top:4px}
+    .nav-links{display:flex;align-items:center;gap:28px}
+    .nav-links a{font:700 10px var(--alt);letter-spacing:.12em;text-transform:uppercase;color:#705b64;transition:.2s}
+    .nav-links a:hover{color:var(--rose)}
+    .nav-cta{padding:12px 17px;font-size:10px}
+    .menu-toggle{display:none;background:none;border:0;color:var(--rose);font-size:24px}
+    /* HERO */
+    .hero{min-height:690px;position:relative;display:flex;align-items:center;isolation:isolate;overflow:hidden;background:#eed5dd}
+    .hero:before{content:"";position:absolute;inset:0;z-index:-2;background:
+      linear-gradient(90deg,rgba(255,247,249,.97) 0%,rgba(255,245,248,.88) 37%,rgba(255,239,244,.34) 68%,rgba(255,239,244,.08) 100%),
+      url("https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=2000&q=90") center 38%/cover no-repeat}
+    .hero:after{content:"";position:absolute;z-index:-1;right:-90px;bottom:-180px;width:560px;height:560px;border:1px solid #fff9;border-radius:50%;box-shadow:0 0 0 45px #fff2,0 0 0 90px #fff1}
+    .hero-content{max-width:650px;padding:100px 0 115px}
+    .hero-kicker{font:700 10px var(--alt);letter-spacing:.25em;color:var(--rose);text-transform:uppercase}
+    .hero h1{font:500 clamp(54px,8vw,94px)/.98 var(--serif);letter-spacing:-.055em;margin:23px 0 22px;color:#3b2931}
+    .hero h1 em{font-weight:500;color:var(--rose)}
+    .hero-copy{max-width:470px;color:#715e66;font-size:16px;line-height:1.85}
+    .hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}
+    .hero-note{display:flex;align-items:center;gap:12px;margin-top:42px;color:#826d75;font-size:11px;letter-spacing:.05em}
+    .hero-note span{width:34px;height:1px;background:#bd8297}
+    .hero-stamp{position:absolute;right:8%;bottom:11%;width:132px;height:132px;border:1px solid #fff;border-radius:50%;display:grid;place-items:center;color:#fff;text-align:center;font:italic 16px/1.3 var(--serif);transform:rotate(10deg);text-shadow:0 2px 12px #69404d}
+    .hero-stamp b{font:700 8px var(--alt);letter-spacing:.18em;display:block}
+    .hero-side{position:absolute;right:25px;top:50%;writing-mode:vertical-rl;letter-spacing:.3em;font:700 9px var(--alt);color:#966b7b}
+    .ticker{background:#f6e5ea;padding:14px 0;overflow:hidden;border-top:1px solid #fff;border-bottom:1px solid #fff}
+    .ticker-track{display:flex;gap:48px;width:max-content;animation:ticker 28s linear infinite;color:#946778;font:700 10px var(--alt);letter-spacing:.2em;text-transform:uppercase}
+    .ticker-track span:after{content:"✳";margin-left:48px;color:#c58da1}
+    @keyframes ticker{to{transform:translateX(-50%)}}
+    /* INTRO */
+    .intro{padding:115px 0 105px;position:relative}
+    .intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}
+    .intro-photo{position:relative;padding:0 35px 35px 0}
+    .intro-photo img{height:530px;width:100%;object-fit:cover;object-position:center;border-radius:180px 180px 4px 4px}
+    .intro-photo:after{content:"";position:absolute;right:0;bottom:0;width:68%;height:68%;border:1px solid #dcaebe;z-index:-1}
+    .photo-caption{position:absolute;bottom:0;left:25px;background:#fff;padding:17px 22px;box-shadow:var(--shadow);font:italic 17px var(--serif);color:var(--rose)}
+    .intro-copy h2{font:500 clamp(38px,5vw,58px)/1.1 var(--serif);margin:16px 0 20px;letter-spacing:-.035em}
+    .intro-copy h2 em{color:var(--rose)}
+    .intro-copy p{color:var(--muted);font-size:14px;line-height:1.9}
+    .signature{font:italic 25px var(--serif);color:var(--rose);margin-top:24px}
+    .signature small{display:block;font:700 9px var(--alt);letter-spacing:.2em;color:#9a828b;margin-top:4px}
+    .mini-points{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:28px}
+    .mini-point{display:flex;gap:10px;align-items:flex-start;color:#725e66;font-size:12px}
+    .mini-point b{color:var(--rose);font-size:17px;line-height:1}
+    /* SERVICES */
+    .services{padding:105px 0;background:#fff5f7;position:relative}
+    .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .service-card{background:#fff;border:1px solid #f1dfe5;padding:30px 27px 28px;position:relative;min-height:260px;transition:.35s;overflow:hidden}
+    .service-card:hover{transform:translateY(-7px);box-shadow:var(--shadow);border-color:#dfb2c1}
+    .service-num{font:italic 35px var(--serif);color:#e2b9c6}
+    .service-card h3{font:500 25px var(--serif);margin:13px 0 9px}
+    .service-card p{font-size:13px;color:var(--muted);margin:0}
+    .service-arrow{position:absolute;right:24px;bottom:22px;color:var(--rose);font-size:22px}
+    /* PACKAGES */
+    .packages{padding:112px 0 120px;background:#fff}
+    .package-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+    .package{border:1px solid var(--line);background:#fffdfd;padding:30px 26px;position:relative;display:flex;flex-direction:column;transition:.3s}
+    .package:nth-child(2){background:#fff5f7;border-color:#d9a5b6;transform:translateY(-13px);box-shadow:var(--shadow)}
+    .package:hover{box-shadow:var(--shadow);transform:translateY(-7px)}
+    .package:nth-child(2):hover{transform:translateY(-18px)}
+    .package-tag{position:absolute;top:0;right:0;background:var(--rose);color:#fff;padding:8px 13px;font:700 9px var(--alt);letter-spacing:.13em;text-transform:uppercase}
+    .package-type{font:700 9px var(--alt);letter-spacing:.2em;text-transform:uppercase;color:#a67b8b}
+    .package h3{font:500 30px var(--serif);margin:12px 0 4px}
+    .package-sub{font-size:12px;color:var(--muted);min-height:40px}
+    .price{font:500 46px var(--display);letter-spacing:-.04em;color:var(--rose);margin:18px 0 5px}
+    .price small{font:500 12px var(--body);color:#927c84;letter-spacing:0}
+    .package-rule{height:1px;background:var(--line);margin:18px 0}
+    .package ul{list-style:none;margin:0 0 25px;padding:0;display:grid;gap:12px;flex:1}
+    .package li{font-size:12px;color:#705e66;display:flex;gap:10px;align-items:flex-start}
+    .package li:before{content:"✓";color:var(--rose);font-weight:700}
+    .package .btn{width:100%;font-size:10px}
+    .package-note{text-align:center;color:#8d7981;font-size:11px;margin:28px auto 0;max-width:700px}
+    /* PROCESS */
+    .process{padding:100px 0;background:#f8e9ee}
+    .process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+    .process-step{border-top:1px solid #d6a7b7;padding-top:20px}
+    .process-step span{font:italic 30px var(--serif);color:var(--rose)}
+    .process-step h3{font:600 16px var(--alt);margin:13px 0 7px}
+    .process-step p{font-size:12px;color:var(--muted);margin:0}
+    /* GALLERY */
+    .gallery{padding:110px 0 115px;overflow:hidden}
+    .gallery-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:35px;gap:25px}
+    .gallery-head .section-title{margin-bottom:0}
+    .gallery-controls{display:flex;gap:8px}
+    .circle-btn{width:43px;height:43px;border:1px solid #dfb6c3;border-radius:50%;background:#fff;color:var(--rose);font-size:20px;transition:.2s}
+    .circle-btn:hover{background:var(--rose);color:#fff}
+    .gallery-window{overflow:hidden}
+    .gallery-track{display:flex;gap:17px;transition:transform .55s cubic-bezier(.2,.7,.2,1);will-change:transform}
+    .gallery-item{flex:0 0 calc(33.333% - 12px);height:390px;position:relative;overflow:hidden;cursor:zoom-in;background:#f4e3e9}
+    .gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+    .gallery-item:hover img{transform:scale(1.06)}
+    .gallery-item:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#26151d80);pointer-events:none}
+    .gallery-label{position:absolute;bottom:19px;left:20px;color:#fff;z-index:1;font:italic 19px var(--serif)}
+    .gallery-hint{text-align:center;color:#9b858e;font-size:11px;margin-top:18px}
+    /* TESTIMONIALS */
+    .reviews{background:#fff5f7;padding:105px 0 110px}
+    .review-stage{max-width:780px;margin:auto;position:relative;min-height:250px;text-align:center}
+    .review-card{display:none;animation:fade .5s ease}
+    .review-card.active{display:block}
+    @keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+    .stars{color:#c58a9e;letter-spacing:.25em;font-size:16px}
+    .review-quote{font:italic clamp(23px,3vw,34px)/1.45 var(--serif);color:#58414b;margin:22px 0}
+    .review-name{font:700 10px var(--alt);letter-spacing:.17em;text-transform:uppercase;color:var(--rose)}
+    .review-type{font-size:11px;color:#9a858d;margin-top:5px}
+    .review-dots{display:flex;justify-content:center;gap:8px;margin-top:27px}
+    .review-dot{width:7px;height:7px;border:0;border-radius:50%;background:#e4c5cf;padding:0}
+    .review-dot.active{background:var(--rose);width:22px;border-radius:10px}
+    .review-disclaimer{font-size:10px;color:#9a858d;text-align:center;margin-top:30px}
+    /* FAQ / CTA */
+    .faq{padding:110px 0}
+    .faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px}
+    .faq-intro h2{font:500 48px/1.08 var(--serif);margin:16px 0}
+    .faq-intro p{font-size:13px;color:var(--muted)}
+    .faq-item{border-bottom:1px solid var(--line)}
+    .faq-q{width:100%;padding:21px 0;background:none;border:0;display:flex;justify-content:space-between;text-align:left;gap:15px;color:var(--ink);font:600 14px var(--alt)}
+    .faq-q span:last-child{color:var(--rose);font-size:20px;transition:.2s}
+    .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;color:var(--muted);font-size:13px}
+    .faq-item.open .faq-a{max-height:180px;padding:0 30px 20px 0}
+    .faq-item.open .faq-q span:last-child{transform:rotate(45deg)}
+    .final-cta{padding:85px 0;background:linear-gradient(115deg,#f4dce4,#fff5f7 55%,#eecbd7);text-align:center;position:relative;overflow:hidden}
+    .final-cta:before,.final-cta:after{content:"";position:absolute;width:260px;height:260px;border:1px solid #fff9;border-radius:50%}
+    .final-cta:before{left:-90px;top:-110px}.final-cta:after{right:-90px;bottom:-140px}
+    .final-cta h2{font:500 clamp(36px,5vw,58px)/1.1 var(--serif);margin:14px auto;max-width:700px}
+    .final-cta p{color:#795f6a;font-size:14px;margin:0 auto 25px;max-width:500px}
+    /* FOOTER */
+    footer{background:#392a32;color:#f9edf1;padding:62px 0 90px}
+    .footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:50px}
+    .footer-brand{font:500 30px var(--serif);margin-bottom:12px}
+    footer p,footer a{font-size:12px;color:#d3bbc4}
+    .footer-title{font:700 10px var(--alt);letter-spacing:.2em;text-transform:uppercase;color:#e9b9c9;margin-bottom:17px}
+    .footer-links{display:grid;gap:10px}
+    .socials{display:flex;gap:10px;margin-top:20px}
+    .socials a{width:37px;height:37px;border:1px solid #896a78;border-radius:50%;display:grid;place-items:center;color:#f5dce4;transition:.2s}
+    .socials a:hover{background:#a95070;border-color:#a95070}
+    .socials svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    .copyright{border-top:1px solid #624b56;margin-top:45px;padding-top:20px;font-size:10px;color:#b89eaa;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    /* FLOATING */
+    .float-stack{position:fixed;right:20px;bottom:22px;z-index:60;display:grid;gap:10px}
+    .float-link{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;color:#fff;box-shadow:0 7px 22px #55324130;transition:.25s;position:relative}
+    .float-link:hover{transform:translateY(-4px) scale(1.04)}
+    .float-link svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    .float-wa{background:#279b68}.float-map{background:#a95070}
+    .float-link:before{content:attr(data-label);position:absolute;right:62px;white-space:nowrap;background:#49343e;color:#fff;padding:7px 10px;border-radius:3px;font:600 10px var(--alt);opacity:0;pointer-events:none;transition:.2s}
+    .float-link:hover:before{opacity:1}
+    /* MODAL + LIGHTBOX */
+    .modal,.lightbox{position:fixed;inset:0;z-index:100;background:#24171dcc;display:none;align-items:center;justify-content:center;padding:20px}
+    .modal.show,.lightbox.show{display:flex}
+    .modal-panel{width:min(680px,100%);max-height:92vh;overflow:auto;background:#fffafb;padding:34px;position:relative;box-shadow:0 30px 90px #1d101b60}
+    .modal-close,.lightbox-close{position:absolute;right:17px;top:13px;border:0;background:none;font-size:27px;color:#8c6273}
+    .modal-panel h2{font:500 36px var(--serif);margin:7px 0}
+    .modal-panel>p{font-size:12px;color:var(--muted);margin:0 0 23px}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .field{display:grid;gap:6px}
+    .field.full{grid-column:1/-1}
+    .field label{font:700 10px var(--alt);letter-spacing:.08em;color:#705b65}
+    .field input,.field select,.field textarea{width:100%;border:1px solid #ead7de;background:#fff;padding:12px 13px;outline:none;color:var(--ink);border-radius:2px;font-size:13px}
+    .field input:focus,.field select:focus,.field textarea:focus{border-color:#c7839b;box-shadow:0 0 0 3px #e9a9bb25}
+    .field textarea{min-height:85px;resize:vertical}
+    .form-submit{width:100%;margin-top:19px}
+    .form-small{font-size:10px!important;color:#9b858e!important;margin:12px 0 0!important}
+    .lightbox img{max-width:min(900px,90vw);max-height:85vh;object-fit:contain;box-shadow:0 20px 60px #0008}
+    .lightbox-close{color:#fff;right:28px;top:20px;font-size:34px}
+    /* reveal + brush animation */
+    .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+    .reveal.visible{opacity:1;transform:translateY(0)}
+    .brush-orbit{position:absolute;right:7%;top:12%;width:80px;height:80px;border:1px solid #d9aabb;border-radius:50%;animation:orbit 14s linear infinite;opacity:.7}
+    .brush-orbit:before{content:"✧";position:absolute;left:34px;top:-13px;color:#a95070;font-size:25px;background:#fff5f7}
+    @keyframes orbit{to{transform:rotate(360deg)}}
+    @media(max-width:900px){
+      .nav-links{gap:15px}.nav-links a{font-size:9px}
+      .intro-grid{gap:45px}.package-grid{gap:12px}.package{padding:25px 18px}
+      .faq-grid{gap:40px}
+    }
+    @media(max-width:700px){
+      html{scroll-padding-top:80px}
+      .container{width:min(100% - 34px,560px)}
+      .topbar{font-size:9px}
+      .site-header{height:70px}
+      .brand{min-width:0}.brand-mark{width:37px;height:37px}
+      .menu-toggle{display:block}
+      .nav-links{display:none;position:absolute;top:70px;left:0;right:0;background:#fff;padding:18px 22px 22px;box-shadow:0 15px 25px #57324118;flex-direction:column;align-items:stretch;gap:0}
+      .nav-links.open{display:flex}
+      .nav-links a{padding:12px 0;border-bottom:1px solid #f5e8ec;font-size:10px}
+      .nav-cta{display:none}
+      .hero{min-height:690px;align-items:flex-end}
+      .hero:before{background:linear-gradient(0deg,rgba(255,247,249,.98) 0%,rgba(255,247,249,.93) 42%,rgba(255,242,246,.28) 100%),url("https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=1000&q=85") center 25%/cover no-repeat}
+      .hero-content{padding:310px 0 65px}
+      .hero h1{font-size:61px;margin:15px 0}
+      .hero-copy{font-size:14px}
+      .hero-stamp{width:92px;height:92px;right:7%;top:34%;bottom:auto;font-size:12px}
+      .hero-stamp b{font-size:6px}
+      .hero-side{display:none}
+      .intro,.packages,.gallery,.faq{padding:78px 0}
+      .intro-grid{grid-template-columns:1fr;gap:42px}
+      .intro-photo{max-width:440px;margin:auto;width:100%}
+      .intro-photo img{height:430px}
+      .intro-copy h2{font-size:43px}
+      .services,.reviews{padding:78px 0}
+      .service-grid{grid-template-columns:1fr 1fr}
+      .service-card{min-height:225px;padding:23px 19px}
+      .service-card h3{font-size:22px}
+      .package-grid{grid-template-columns:1fr;gap:18px;max-width:480px;margin:auto}
+      .package:nth-child(2){transform:none}
+      .package:nth-child(2):hover,.package:hover{transform:translateY(-5px)}
+      .package{padding:28px}
+      .process-grid{grid-template-columns:1fr 1fr;gap:28px 20px}
+      .gallery-head{align-items:flex-start;flex-direction:column}
+      .gallery-item{flex:0 0 78%;height:350px}
+      .faq-grid{grid-template-columns:1fr;gap:28px}
+      .faq-intro h2{font-size:42px}
+      .footer-grid{grid-template-columns:1fr 1fr;gap:32px}
+      .footer-grid>div:first-child{grid-column:1/-1}
+      .float-stack{right:12px;bottom:78px}
+      .float-link{width:46px;height:46px}
+      footer{padding-bottom:100px}
+      .modal-panel{padding:28px 20px}
+    }
+    @media(max-width:420px){
+      .hero h1{font-size:53px}
+      .hero-actions .btn{width:100%}
+      .service-grid{grid-template-columns:1fr}
+      .service-card{min-height:190px}
+      .mini-points{grid-template-columns:1fr}
+      .form-grid{grid-template-columns:1fr}
+      .field.full{grid-column:auto}
+      .footer-grid{grid-template-columns:1fr}
+      .footer-grid>div:first-child{grid-column:auto}
+      .process-grid{gap:22px 14px}
+    }
+    @media(prefers-reduced-motion:reduce){
+      *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+    }
+  </style>
+
+  <!-- Tukar URL, nombor telefon, kawasan servis dan maklumat perniagaan sebelum diterbitkan. -->
+  <script type="application/ld+json" id="business-schema">
+  {
+    "@context":"https://schema.org",
+    "@type":"MakeupArtist",
+    "name":"MUA BY Aleez",
+    "url":"https://www.domainanda.com/",
+    "image":"https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=1200&q=85",
+    "description":"Perkhidmatan solekan untuk majlis nikah, sanding, pertunangan, dinner, konvokesyen dan acara istimewa.",
+    "priceRange":"RM180-RM450",
+    "areaServed":{"@type":"Country","name":"Malaysia"},
+    "sameAs":[
+      "https://www.facebook.com/usernameanda",
+      "https://www.instagram.com/usernameanda",
+      "https://www.tiktok.com/@usernameanda"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="topbar">TEMPAHAN DIBUKA · SEMAK TARIKH ANDA MELALUI WHATSAPP</div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#utama" aria-label="MUA BY Aleez - Laman utama">
+        <span class="brand-mark">A.</span><span class="brand-name">MUA BY ALEEZ<small>MAKEUP & BEAUTY</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+      <nav class="nav-links" id="navLinks" aria-label="Menu utama">
+        <a href="#tentang">Tentang</a><a href="#servis">Servis</a><a href="#pakej">Pakej</a><a href="#galeri">Galeri</a><a href="#soalan">FAQ</a>
+      </nav>
+      <a class="btn btn-primary nav-cta" href="#tempahan">Tanya Tarikh <span>↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="utama">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-kicker">MUA BY ALEEZ · MAKEUP FOR YOUR MOMENT</div>
+          <h1>Hari istimewa,<br><em>seri tersendiri.</em></h1>
+          <p class="hero-copy">Ada hari yang kita mahu kenang lama. Biar solekan melengkapkan penampilan anda — kemas, sesuai dengan acara dan tetap terasa seperti diri sendiri.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#pakej">Lihat Pakej Makeup <span>↗</span></a>
+            <button class="btn btn-outline" type="button" onclick="openBooking('Pertanyaan umum')">Tanya Aleez</button>
+          </div>
+          <div class="hero-note"><span></span> NIKAH · SANDING · TUNANG · DINNER · EVENT</div>
+        </div>
+      </div>
+      <div class="hero-stamp">Beauty in<br>your own way<b>MUA BY ALEEZ</b></div>
+      <div class="hero-side">MAKEUP THAT FEELS LIKE YOU</div>
+      <div class="brush-orbit" aria-hidden="true"></div>
+    </section>
+
+    <div class="ticker" aria-hidden="true"><div class="ticker-track">
+      <span>Makeup nikah</span><span>Makeup sanding</span><span>Makeup tunang</span><span>Makeup dinner</span><span>Makeup event</span><span>Makeup nikah</span><span>Makeup sanding</span><span>Makeup tunang</span><span>Makeup dinner</span><span>Makeup event</span>
+    </div></div>
+
+    <section class="intro" id="tentang">
+      <div class="container intro-grid">
+        <div class="intro-photo reveal">
+          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1000&q=85" alt="Persediaan solekan dan produk kecantikan" loading="lazy">
+          <div class="photo-caption">Solekan yang meraikan diri anda.</div>
+        </div>
+        <div class="intro-copy reveal">
+          <span class="eyebrow">KENALI MUA BY ALEEZ</span>
+          <h2>Bukan untuk mengubah wajah. <em>Untuk menyerlahkan seri.</em></h2>
+          <p>Setiap orang ada keselesaan dan cita rasa sendiri. Sebab itu, sebelum mula menyolek, Aleez mahu tahu acara anda, gaya yang disukai dan hasil yang anda bayangkan.</p>
+          <p>Sama ada anda mahukan penampilan lembut untuk majlis akad nikah atau solekan yang lebih menyerlah untuk malam resepsi, pilihan gaya akan dibincangkan supaya hasilnya sesuai dengan acara dan personaliti anda.</p>
+          <div class="mini-points">
+            <div class="mini-point"><b>✳</b><span>Perbincangan gaya sebelum sesi makeup</span></div>
+            <div class="mini-point"><b>✳</b><span>Pilihan look mengikut jenis acara</span></div>
+            <div class="mini-point"><b>✳</b><span>Maklumat harga dinyatakan lebih awal</span></div>
+            <div class="mini-point"><b>✳</b><span>Pertanyaan dan semakan tarikh melalui WhatsApp</span></div>
+          </div>
+          <div class="signature">Aleez <small>MAKEUP ARTIST · MUA BY ALEEZ</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="servis">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">PILIH MENGIKUT ACARA</span>
+          <h2 class="section-title">Satu sentuhan, untuk<br><em>pelbagai momen.</em></h2>
+          <p class="section-desc">Setiap acara ada suasananya sendiri. Pilih jenis solekan yang paling dekat dengan keperluan anda.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card reveal"><div class="service-num">01</div><h3>Makeup Nikah</h3><p>Look lembut dan kemas untuk melengkapkan detik akad nikah serta sesi fotografi.</p><a class="service-arrow" href="#pakej" aria-label="Lihat pakej">↗</a></article>
+          <article class="service-card reveal"><div class="service-num">02</div><h3>Makeup Sanding</h3><p>Penampilan lebih menyerlah untuk hari resepsi, pelamin dan gambar kenangan.</p><a class="service-arrow" href="#pakej" aria-label="Lihat pakej">↗</a></article>
+          <article class="service-card reveal"><div class="service-num">03</div><h3>Makeup Tunang</h3><p>Solekan manis dan tersusun untuk majlis pertunangan bersama keluarga.</p><a class="service-arrow" href="#pakej" aria-label="Lihat pakej">↗</a></article>
+          <article class="service-card reveal"><div class="service-num">04</div><h3>Makeup Dinner</h3><p>Look yang sesuai untuk majlis makan malam, annual dinner dan acara rasmi.</p><a class="service-arrow" href="#pakej" aria-label="Lihat pakej">↗</a></article>
+          <article class="service-card reveal"><div class="service-num">05</div><h3>Makeup Event</h3><p>Untuk photoshoot, majlis keluarga, sambutan dan acara yang anda hadiri.</p><a class="service-arrow" href="#pakej" aria-label="Lihat pakej">↗</a></article>
+          <article class="service-card reveal"><div class="service-num">06</div><h3>Makeup Konvokesyen</h3><p>Penampilan segar dan kemas untuk hari graduasi serta sesi bergambar.</p><a class="service-arrow" href="#pakej" aria-label="Lihat pakej">↗</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="packages" id="pakej">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">PILIHAN PAKEJ</span>
+          <h2 class="section-title">Cari pakej yang<br><em>sesuai dengan acara.</em></h2>
+          <p class="section-desc">Semak pilihan di bawah. Jika acara atau keperluan anda berbeza, boleh terus bertanya untuk sebut harga yang tepat.</p>
+        </div>
+        <div class="package-grid">
+          <article class="package reveal">
+            <div class="package-type">01 · SIMPLE LOOK</div>
+            <h3>Soft Glam</h3>
+            <div class="package-sub">Untuk dinner, event dan sesi bergambar.</div>
+            <div class="price">RM180 <small>/ sesi</small></div>
+            <div class="package-rule"></div>
+            <ul><li>Persediaan kulit asas</li><li>Solekan soft glam</li><li>Makeup mata dan bulu mata</li><li>Finishing dan touch-up sebelum selesai</li><li>Perbincangan look ringkas</li></ul>
+            <button class="btn btn-outline choose-package" data-package="Soft Glam — RM180">Pilih Makeup Ini <span>↗</span></button>
+          </article>
+          <article class="package reveal">
+            <div class="package-tag">Pilihan acara</div>
+            <div class="package-type">02 · BRIDAL LOOK</div>
+            <h3>Makeup Nikah</h3>
+            <div class="package-sub">Untuk majlis akad nikah dan sesi fotografi.</div>
+            <div class="price">RM280 <small>/ sesi</small></div>
+            <div class="package-rule"></div>
+            <ul><li>Perbincangan gaya sebelum majlis</li><li>Persediaan kulit dan base makeup</li><li>Solekan bridal mengikut rujukan</li><li>Makeup mata dan bulu mata</li><li>Finishing untuk sesi fotografi</li></ul>
+            <button class="btn btn-primary choose-package" data-package="Makeup Nikah — RM280">Pilih Makeup Ini <span>↗</span></button>
+          </article>
+          <article class="package reveal">
+            <div class="package-type">03 · RECEPTION LOOK</div>
+            <h3>Makeup Sanding</h3>
+            <div class="package-sub">Untuk majlis resepsi dan acara utama.</div>
+            <div class="price">RM350 <small>/ sesi</small></div>
+            <div class="package-rule"></div>
+            <ul><li>Perbincangan gaya dan tema majlis</li><li>Persediaan kulit dan base makeup</li><li>Solekan sanding</li><li>Makeup mata dan bulu mata</li><li>Finishing sebelum sesi fotografi</li></ul>
+            <button class="btn btn-outline choose-package" data-package="Makeup Sanding — RM350">Pilih Makeup Ini <span>↗</span></button>
+          </article>
+          <article class="package reveal">
+            <div class="package-type">04 · ENGAGEMENT</div>
+            <h3>Makeup Tunang</h3>
+            <div class="package-sub">Look manis untuk majlis pertunangan.</div>
+            <div class="price">RM230 <small>/ sesi</small></div>
+            <div class="package-rule"></div>
+            <ul><li>Persediaan kulit asas</li><li>Solekan mengikut tema pilihan</li><li>Makeup mata dan bulu mata</li><li>Finishing sebelum majlis</li></ul>
+            <button class="btn btn-outline choose-package" data-package="Makeup Tunang — RM230">Pilih Makeup Ini <span>↗</span></button>
+          </article>
+          <article class="package reveal">
+            <div class="package-type">05 · SPECIAL OCCASION</div>
+            <h3>Dinner / Event</h3>
+            <div class="package-sub">Untuk acara rasmi, makan malam dan sambutan.</div>
+            <div class="price">RM200 <small>/ sesi</small></div>
+            <div class="package-rule"></div>
+            <ul><li>Persediaan kulit asas</li><li>Solekan mengikut dress code</li><li>Makeup mata dan bulu mata</li><li>Finishing sebelum acara</li></ul>
+            <button class="btn btn-outline choose-package" data-package="Dinner / Event — RM200">Pilih Makeup Ini <span>↗</span></button>
+          </article>
+          <article class="package reveal">
+            <div class="package-type">06 · GROUP BOOKING</div>
+            <h3>Makeup Keluarga</h3>
+            <div class="package-sub">Untuk ibu, saudara atau ahli keluarga pengantin.</div>
+            <div class="price">RM160 <small>/ seorang</small></div>
+            <div class="package-rule"></div>
+            <ul><li>Solekan untuk ahli keluarga</li><li>Gaya mengikut kesesuaian acara</li><li>Harga dikira mengikut jumlah orang</li><li>Jadual sesi dibincangkan awal</li></ul>
+            <button class="btn btn-outline choose-package" data-package="Makeup Keluarga — RM160 seorang">Pilih Makeup Ini <span>↗</span></button>
+          </article>
+        </div>
+        <p class="package-note">*Harga di atas ialah contoh untuk demonstrasi laman web. Sahkan harga, perkara yang termasuk, caj perjalanan, deposit dan terma tempahan dengan Aleez sebelum laman diterbitkan.</p>
+      </div>
+    </section>
+
+    <section class="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">MUDAH & JELAS</span>
+          <h2 class="section-title">Dari pertanyaan<br><em>hingga hari makeup.</em></h2>
+          <p class="section-desc">Ini langkah ringkas untuk membantu anda membuat tempahan dengan lebih teratur.</p>
+        </div>
+        <div class="process-grid">
+          <div class="process-step reveal"><span>01</span><h3>Pilih pakej</h3><p>Tentukan jenis makeup dan acara yang anda perlukan.</p></div>
+          <div class="process-step reveal"><span>02</span><h3>Hantar maklumat</h3><p>Berikan tarikh, masa, lokasi dan jumlah orang melalui borang.</p></div>
+          <div class="process-step reveal"><span>03</span><h3>Semak kekosongan</h3><p>Aleez akan menyemak jadual dan memaklumkan butiran tempahan.</p></div>
+          <div class="process-step reveal"><span>04</span><h3>Sahkan tempahan</h3><p>Tempahan disahkan selepas persetujuan pakej dan syarat bayaran.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery" id="galeri">
+      <div class="container">
+        <div class="gallery-head">
+          <div><span class="eyebrow">INSPIRASI LOOK</span><h2 class="section-title">Lihat pilihan <em>gaya.</em></h2></div>
+          <div class="gallery-controls"><button class="circle-btn" id="galleryPrev" aria-label="Gambar sebelumnya">←</button><button class="circle-btn" id="galleryNext" aria-label="Gambar seterusnya">→</button></div>
+        </div>
+      </div>
+      <div class="container gallery-window">
+        <div class="gallery-track" id="galleryTrack">
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=850&q=85" alt="Inspirasi gaya solekan 1" loading="lazy"><span class="gallery-label">Soft & Natural</span></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=850&q=85" alt="Inspirasi gaya solekan 2" loading="lazy"><span class="gallery-label">Bridal Inspiration</span></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1512316609839-ce289d3eba0a?auto=format&fit=crop&w=850&q=85" alt="Inspirasi gaya solekan 3" loading="lazy"><span class="gallery-label">Elegant Look</span></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=850&q=85" alt="Inspirasi gaya solekan 4" loading="lazy"><span class="gallery-label">Event Makeup</span></div>
+          <div class="gallery-item"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=850&q=85" alt="Inspirasi gaya solekan 5" loading="lazy"><span class="gallery-label">Fresh Finish</span></div>
+        </div>
+      </div>
+      <p class="gallery-hint">Tekan mana-mana gambar untuk melihat paparan lebih besar. *Gambar contoh — gantikan dengan hasil makeup sebenar MUA BY Aleez.</p>
+    </section>
+
+    <section class="reviews">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">PENGALAMAN PELANGGAN</span><h2 class="section-title">Kata mereka <em>selepas sesi.</em></h2></div>
+        <div class="review-stage" id="reviewStage">
+          <article class="review-card active"><div class="stars">★★★★★</div><p class="review-quote">“Masukkan testimoni sebenar pelanggan di sini. Ceritakan pengalaman mereka tentang proses konsultasi, hasil makeup dan layanan.”</p><div class="review-name">Nama pelanggan</div><div class="review-type">Jenis makeup · Contoh kandungan</div></article>
+          <article class="review-card"><div class="stars">★★★★★</div><p class="review-quote">“Gantikan ruangan ini dengan maklum balas pelanggan sebenar. Pilih ayat yang menyebut perkara khusus, bukan pujian umum semata-mata.”</p><div class="review-name">Nama pelanggan</div><div class="review-type">Jenis makeup · Contoh kandungan</div></article>
+          <article class="review-card"><div class="stars">★★★★★</div><p class="review-quote">“Gunakan testimoni yang telah mendapat kebenaran pelanggan untuk dipaparkan di laman web.”</p><div class="review-name">Nama pelanggan</div><div class="review-type">Jenis makeup · Contoh kandungan</div></article>
+        </div>
+        <div class="review-dots" id="reviewDots"><button class="review-dot active" aria-label="Testimoni 1"></button><button class="review-dot" aria-label="Testimoni 2"></button><button class="review-dot" aria-label="Testimoni 3"></button></div>
+        <p class="review-disclaimer">Nota: Kandungan di atas ialah teks panduan. Gantikan dengan testimoni sebenar sebelum diterbitkan.</p>
+      </div>
+    </section>
+
+    <section class="faq" id="soalan">
+      <div class="container faq-grid">
+        <div class="faq-intro reveal"><span class="eyebrow">SOALAN LAZIM</span><h2>Sebelum anda<br><em>buat tempahan.</em></h2><p>Belum pasti pakej mana yang sesuai? Semak jawapan ringkas ini atau terus hantar pertanyaan kepada Aleez.</p><button class="btn btn-primary" onclick="openBooking('Pertanyaan umum')">Tanya Melalui WhatsApp ↗</button></div>
+        <div class="faq-list reveal">
+          <div class="faq-item"><button class="faq-q"><span>Bagaimana cara untuk semak tarikh kosong?</span><span>＋</span></button><div class="faq-a">Isi borang pertanyaan dengan tarikh dan lokasi acara. Maklumat tersebut akan dihantar ke WhatsApp untuk semakan jadual.</div></div>
+          <div class="faq-item"><button class="faq-q"><span>Adakah makeup boleh dibuat di lokasi pelanggan?</span><span>＋</span></button><div class="faq-a">Sila semak kawasan perkhidmatan dengan Aleez. Caj perjalanan, jika ada, perlu dimaklumkan sebelum tempahan disahkan.</div></div>
+          <div class="faq-item"><button class="faq-q"><span>Boleh saya berikan gambar rujukan makeup?</span><span>＋</span></button><div class="faq-a">Boleh. Anda boleh kongsikan gambar rujukan melalui WhatsApp supaya gaya yang diinginkan dapat dibincangkan lebih awal.</div></div>
+          <div class="faq-item"><button class="faq-q"><span>Bagaimana tempahan disahkan?</span><span>＋</span></button><div class="faq-a">Selepas tarikh dan pakej dipersetujui, Aleez akan menerangkan kaedah bayaran, deposit dan syarat tempahan. Simpan bukti pengesahan untuk rujukan.</div></div>
+          <div class="faq-item"><button class="faq-q"><span>Adakah harga termasuk caj perjalanan?</span><span>＋</span></button><div class="faq-a">Harga pakej yang dipaparkan belum mengambil kira caj perjalanan. Jumlah akhir bergantung pada lokasi dan keperluan tempahan.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta" id="tempahan">
+      <div class="container reveal">
+        <span class="eyebrow">JADUAL TEMPAHAN</span>
+        <h2>Tarikh majlis dah ada?<br><em>Jom semak kekosongan.</em></h2>
+        <p>Beritahu jenis acara, tarikh dan lokasi anda. Aleez akan bantu semak pilihan makeup yang bersesuaian.</p>
+        <button class="btn btn-primary" onclick="openBooking('Pertanyaan umum')">Hantar Pertanyaan Sekarang ↗</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div><div class="footer-brand">MUA BY Aleez.</div><p>Solekan untuk hari yang anda mahu kenang. Hubungi kami untuk pertanyaan pakej dan semakan tarikh.</p>
+          <div class="socials">
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3c-3 0-5 2-5 5v2H6v4h3v5h4v-5h3l1-4h-4V9c0-.7.3-1 1-1z"/></svg></a>
+            <a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M14 4v10.5a4.5 4.5 0 1 1-4-4.47M14 4c.5 3 2.5 5 5 5"/></svg></a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+          </div>
+        </div>
+        <div><div class="footer-title">Pautan Pantas</div><div class="footer-links"><a href="#tentang">Tentang Aleez</a><a href="#servis">Jenis Makeup</a><a href="#pakej">Harga Pakej</a><a href="#galeri">Galeri</a><a href="#soalan">Soalan Lazim</a></div></div>
+        <div><div class="footer-title">Pertanyaan & Lokasi</div><p>WhatsApp: <a href="#" onclick="openBooking('Pertanyaan umum');return false;">Klik untuk hubungi Aleez</a></p><p>Kawasan perkhidmatan: Sila kemas kini lokasi operasi.</p><p>Waktu operasi: Mengikut janji temu.</p></div>
+      </div>
+      <div class="copyright"><span>© <span id="year"></span> MUA BY Aleez. Hak cipta terpelihara.</span><span>Direka untuk memudahkan pelanggan membuat pertanyaan.</span></div>
+    </div>
+  </footer>
+
+  <div class="float-stack">
+    <a class="float-link float-map" href="https://www.google.com/maps/search/?api=1&query=makeup+artist+Malaysia" target="_blank" rel="noopener" data-label="Lihat lokasi" aria-label="Google Maps"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/></svg></a>
+    <a class="float-link float-wa" id="floatWhatsApp" href="#" data-label="WhatsApp Aleez" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.1A8.5 8.5 0 1 1 20 11.5z"/><path d="M9 8.5c.4 2.5 2 4.1 4.5 5l1.2-1.2 2 .9c-.2 1.5-1.2 2.3-2.8 2.2-3.7-.3-6.8-3.4-7.1-7.1-.1-1.6.7-2.6 2.2-2.8l.9 2z"/></svg></a>
+  </div>
+
+  <!-- Borang popup -->
+  <div class="modal" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <button class="modal-close" id="modalClose" aria-label="Tutup borang">×</button>
+      <span class="eyebrow">PERTANYAAN TEMPAHAN</span>
+      <h2 id="modalTitle">Ceritakan acara anda.</h2>
+      <p>Lengkapkan maklumat di bawah. WhatsApp akan dibuka dengan butiran pertanyaan anda.</p>
+      <form id="bookingForm">
+        <div class="form-grid">
+          <div class="field"><label for="customerName">Nama penuh *</label><input id="customerName" name="name" required placeholder="Nama anda"></div>
+          <div class="field"><label for="customerPhone">Nombor telefon *</label><input id="customerPhone" name="phone" type="tel" required placeholder="Contoh: 0123456789"></div>
+          <div class="field"><label for="makeupType">Jenis makeup *</label><select id="makeupType" name="package" required><option value="">Pilih jenis makeup</option><option>Soft Glam</option><option>Makeup Nikah</option><option>Makeup Sanding</option><option>Makeup Tunang</option><option>Dinner / Event</option><option>Makeup Konvokesyen</option><option>Makeup Keluarga</option><option>Pertanyaan pakej lain</option></select></div>
+          <div class="field"><label for="eventDate">Tarikh acara *</label><input id="eventDate" name="date" type="date" required></div>
+          <div class="field"><label for="eventTime">Masa makeup diperlukan</label><input id="eventTime" name="time" type="time"></div>
+          <div class="field"><label for="peopleCount">Jumlah orang</label><select id="peopleCount" name="people"><option>1 orang</option><option>2 orang</option><option>3 orang</option><option>4 orang</option><option>5 orang atau lebih</option></select></div>
+          <div class="field full"><label for="eventLocation">Lokasi / alamat acara *</label><input id="eventLocation" name="location" required placeholder="Contoh: Shah Alam, Selangor"></div>
+          <div class="field full"><label for="eventNotes">Nota tambahan</label><textarea id="eventNotes" name="notes" placeholder="Tema majlis, gaya makeup pilihan atau soalan anda..."></textarea></div>
+        </div>
+        <button class="btn btn-primary form-submit" type="submit">Hantar Pertanyaan Ke WhatsApp ↗</button>
+        <p class="form-small">Penghantaran borang akan membuka WhatsApp. Tempahan belum disahkan sehingga mendapat maklum balas daripada Aleez.</p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Lightbox galeri -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Paparan gambar besar">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Tutup gambar">×</button>
+    <img id="lightboxImage" src="" alt="Paparan gambar galeri">
+  </div>
+
+  <script>
+    // ===================== MAKLUMAT YANG PERLU DIKEMAS KINI =====================
+    const BUSINESS_WHATSAPP = "60123456789"; // Tukar kepada nombor WhatsApp Aleez, format 60 tanpa +
+    // ==========================================================================
+
+    const $ = (selector, root=document) => root.querySelector(selector);
+    const $$ = (selector, root=document) => [...root.querySelectorAll(selector)];
+    const modal = $("#bookingModal");
+    const packageSelect = $("#makeupType");
+
+    function openBooking(packageName="Pertanyaan umum"){
+      modal.classList.add("show");
+      document.body.classList.add("modal-open");
+      const mapping = {
+        "Soft Glam — RM180":"Soft Glam",
+        "Makeup Nikah — RM280":"Makeup Nikah",
+        "Makeup Sanding — RM350":"Makeup Sanding",
+        "Makeup Tunang — RM230":"Makeup Tunang",
+        "Dinner / Event — RM200":"Dinner / Event",
+        "Makeup Keluarga — RM160 seorang":"Makeup Keluarga"
+      };
+      packageSelect.value = mapping[packageName] || "";
+      if(packageName === "Pertanyaan umum") packageSelect.value = "";
+      setTimeout(()=>$("#customerName").focus(),150);
+    }
+    function closeBooking(){
+      modal.classList.remove("show");
+      document.body.classList.remove("modal-open");
+    }
+    window.openBooking = openBooking;
+    $("#modalClose").addEventListener("click",closeBooking);
+    modal.addEventListener("click",e=>{if(e.target===modal)closeBooking()});
+    document.addEventListener("keydown",e=>{
+      if(e.key==="Escape"){closeBooking();closeLightbox()}
+    });
+    $$(".choose-package").forEach(button=>{
+      button.addEventListener("click",()=>openBooking(button.dataset.package));
+    });
+
+    $("#bookingForm").addEventListener("submit",e=>{
+      e.preventDefault();
+      const form = new FormData(e.currentTarget);
+      const name = form.get("name").trim();
+      const phone = form.get("phone").trim();
+      const date = form.get("date");
+      const location = form.get("location").trim();
+      if(!name || !phone || !date || !location){alert("Sila lengkapkan semua ruangan wajib.");return;}
+      const message = [
+        "Assalamualaikum MUA BY Aleez, saya ingin membuat pertanyaan tempahan makeup.",
+        "",
+        "Nama: "+name,
+        "No. telefon: "+phone,
+        "Jenis makeup: "+(form.get("package")||"-"),
+        "Tarikh acara: "+date,
+        "Masa: "+(form.get("time")||"Belum ditetapkan"),
+        "Jumlah orang: "+(form.get("people")||"-"),
+        "Lokasi: "+location,
+        "Nota: "+(form.get("notes")||"-"),
+        "",
+        "Boleh bantu semak kekosongan tarikh dan maklumat pakej? Terima kasih."
+      ].join("\n");
+      const url = "https://wa.me/"+BUSINESS_WHATSAPP+"?text="+encodeURIComponent(message);
+      window.open(url,"_blank","noopener");
+      closeBooking();
+    });
+
+    // WhatsApp terapung
+    $("#floatWhatsApp").href = "https://wa.me/"+BUSINESS_WHATSAPP+"?text="+encodeURIComponent("Assalamualaikum Aleez, saya ingin bertanya tentang pakej makeup.");
+
+    // Menu mobile
+    const menuToggle=$("#menuToggle"), navLinks=$("#navLinks");
+    menuToggle.addEventListener("click",()=>{
+      const isOpen=navLinks.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded",String(isOpen));
+      menuToggle.textContent=isOpen?"×":"☰";
+    });
+    $$("#navLinks a").forEach(link=>link.addEventListener("click",()=>{
+      navLinks.classList.remove("open");menuToggle.setAttribute("aria-expanded","false");menuToggle.textContent="☰";
+    }));
+
+    // Galeri slider automatik + kawalan manual
+    const track=$("#galleryTrack");
+    let galleryIndex=0, galleryTimer;
+    function galleryStep(){
+      const item=$(".gallery-item",track);
+      if(!item)return 0;
+      return item.getBoundingClientRect().width+17;
+    }
+    function visibleGalleryCount(){return window.innerWidth<=700?1:3}
+    function moveGallery(direction=1){
+      const max=Math.max(0,$$(".gallery-item",track).length-visibleGalleryCount());
+      galleryIndex+=direction;
+      if(galleryIndex>max)galleryIndex=0;
+      if(galleryIndex<0)galleryIndex=max;
+      track.style.transform=`translateX(${-galleryIndex*galleryStep()}px)`;
+    }
+    function startGallery(){clearInterval(galleryTimer);galleryTimer=setInterval(()=>moveGallery(1),3500)}
+    $("#galleryNext").addEventListener("click",()=>{moveGallery(1);startGallery()});
+    $("#galleryPrev").addEventListener("click",()=>{moveGallery(-1);startGallery()});
+    window.addEventListener("resize",()=>{galleryIndex=0;track.style.transform="translateX(0)";});
+    startGallery();
+
+    // Lightbox
+    const lightbox=$("#lightbox"), lightboxImage=$("#lightboxImage");
+    function closeLightbox(){lightbox.classList.remove("show");}
+    $$(".gallery-item img").forEach(img=>img.addEventListener("click",()=>{
+      lightboxImage.src=img.src;lightboxImage.alt=img.alt;lightbox.classList.add("show");
+    }));
+    $("#lightboxClose").addEventListener("click",closeLightbox);
+    lightbox.addEventListener("click",e=>{if(e.target===lightbox)closeLightbox()});
+
+    // Testimoni auto-slide (teks demo perlu diganti dengan testimoni sebenar)
+    const reviewCards=$$(".review-card"), reviewDots=$$(".review-dot");
+    let reviewIndex=0;
+    function showReview(index){
+      reviewIndex=index;
+      reviewCards.forEach((card,i)=>card.classList.toggle("active",i===index));
+      reviewDots.forEach((dot,i)=>dot.classList.toggle("active",i===index));
+    }
+    reviewDots.forEach((dot,i)=>dot.addEventListener("click",()=>showReview(i)));
+    setInterval(()=>showReview((reviewIndex+1)%reviewCards.length),5000);
+
+    // FAQ accordion
+    $$(".faq-q").forEach(button=>button.addEventListener("click",()=>{
+      const item=button.closest(".faq-item");
+      $$(".faq-item").forEach(other=>{if(other!==item)other.classList.remove("open")});
+      item.classList.toggle("open");
+    }));
+
+    // Animasi kemunculan semasa scroll
+    const observer=new IntersectionObserver(entries=>{
+      entries.forEach(entry=>{
+        if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target);}
+      });
+    },{threshold:.12});
+    $$(".reveal").forEach(el=>observer.observe(el));
+    $("#year").textContent=new Date().getFullYear();
+
+    // Tarikh minimum ialah hari ini
+    const dateInput=$("#eventDate");
+    const localToday=new Date();
+    const yyyy=localToday.getFullYear();
+    const mm=String(localToday.getMonth()+1).padStart(2,"0");
+    const dd=String(localToday.getDate()).padStart(2,"0");
+    dateInput.min=`${yyyy}-${mm}-${dd}`;
+  </script>
+</body>
+</html>
